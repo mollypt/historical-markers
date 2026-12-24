@@ -17,7 +17,7 @@
     ];
 
     const stepText = [
-        "This chart shows the percent of all historical markers that mention a given decade.",
+        "This chart shows the percent of all historical markers that reference a year from a given decade.",
         "The 1860s is the most-documented decade on U.S. historical markers. <br><br> Most of these markers are about the Civil War. The years 1861 to 1865 are the top five most-referenced years in American history.",
         "History about settlements and settlers peaks in the 1850s.",
         "Industry and commerce follows, peaking five decades later.",

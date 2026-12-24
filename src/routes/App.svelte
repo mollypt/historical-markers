@@ -11,10 +11,10 @@
 </script>
 
 <!-- <Cities></Cities> -->
- <div class="title">Contours</div>
+ <!-- <div class="title">Contours</div> -->
  <div class="text">
   <p>The Historical Marker Database contains more than 200,000 U.S. historical markers, offering insight about how cities and towns choose to commemorate their past.
-     One way to examine the historical record is to consider the most salient years.
+     I was curious, what are the most salient years in U.S. history? 
   </p>
  </div>
 
