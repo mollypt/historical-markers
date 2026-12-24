@@ -128,20 +128,17 @@
         if (!clipRect) return
 
         const rect = d3.select(clipRect)
-        rect.interrupt()
-
         const fullWidth = width - margins.x * 2
 
         if (animate) {
-            rect.attr("width", 0).transition()
+            rect.attr("width", 0)
+                .transition()
                 .duration(1000)
                 .ease(d3.easeCubicInOut)
                 .attr("width", fullWidth)
         } else {
             rect.attr("width", fullWidth)
         }
-
-        return () => rect.interrupt()
     })
 
     // Position annotations on corresponding lines
