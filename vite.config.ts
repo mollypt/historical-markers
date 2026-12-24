@@ -13,5 +13,8 @@ export default defineConfig({
                 base: process.env.BASE_PATH || ''
             }
         })
-    ]
+    ],
+	resolve: {
+        dedupe: ['d3-selection', 'd3-transition']
+    }
 });
