@@ -86,6 +86,11 @@
         color: black;
     }
 
+
+    .step:last-child {
+        min-height: 150svh;
+    }
+
     .sticky {
         position: sticky;
         top: 10vh;

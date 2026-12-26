@@ -1,7 +1,7 @@
 
 <script>
     import Scrolly from "./Scrolly.svelte";
-    import Cities from "./Cities.svelte"
+    import Points from "./PointScroll.svelte"
     import SmallMultiple from "./SmallMultiple.svelte"
     import DecadeScroll from "./DecadeScroll.svelte"
 
