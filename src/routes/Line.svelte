@@ -52,7 +52,7 @@
             .sort((a, b) => a.year - b.year)
     })
 
-    // y-max based on both datasets if applicable
+    // y-max based on all datasets
     const yMax = $derived(
         Math.max(10, Math.ceil((d3.max([...processedData, ...processedData2], d => d.value) ?? 0) / 10) * 10)
     )
@@ -70,6 +70,7 @@
 
     const margins = { x: 40, y: 40 }
 
+    // Scales
     const xScale = $derived(
         d3.scaleLinear().domain([1700, 2020]).range([margins.x, width - margins.x])
     )
@@ -78,6 +79,7 @@
         d3.scaleLinear().domain([yMax, 0]).range([margins.y * 1.5, height - margins.y])
     )
 
+    // hover rect
     const overlayWidth = $derived(
         processedData.length ? (width - 2 * margins.x) / processedData.length : 0
     )
@@ -116,8 +118,7 @@
     // Hovered point on first line
     const hoveredDataPoint = $derived(
         hoveredIndex !== null && hoveredIndex !== undefined
-            ? processedData[hoveredIndex] ?? null
-            : null
+            ? (processedData[hoveredIndex] ?? null) : null
     )
 
     const hoveredDataPointX = $derived(hoveredDataPoint ? xScale(hoveredDataPoint.year) : null)
@@ -141,7 +142,7 @@
         }
     })
 
-    // Position annotations on corresponding lines
+    // Position annotations
     let positionedAnnotations = $derived.by(() => {
         if (!Array.isArray(annotations)) return []
 
@@ -158,7 +159,7 @@
 
             const x = xScale(point.year)
             const y = yScale(point.value)
-            const lines = wrapText(item.note, 16)
+            const lines = wrapText(item.note, 16) // thres for wrapping  line
             const lineHeight = 18
             const labelBottom = y - 30
             const labelY = labelBottom - (lines.length - 1) * lineHeight - 4

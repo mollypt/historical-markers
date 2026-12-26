@@ -1,0 +1,56 @@
+{
+  "years": [
+    {
+      "category": "Total",
+      "text": "This chart shows the percent of all historical markers that reference a year from a given decade.",
+      "animate": true
+    },
+    {
+      "category": "Total",
+      "text": "The 1860s is the most-documented decade on U.S. historical markers. <br><br> Most of these markers are about the Civil War. The years 1861 to 1865 are the top five most-referenced years in American history.",
+      "annotations": [
+        { "year": 1770, "note": "The U.S. Revolutionary War begins in 1775" },
+        { "year": 1860, "note": "The Civil War starts in 1861" }
+      ]
+    },
+    {
+      "category": "Settlements & Settlers",
+      "text": "History about settlements and settlers peaks in the 1850s.",
+      "animate": true,
+      "annotations": [
+        { "year": 1850, "note": "1850s: Gold rush & westward expansion" }
+      ]
+    },
+    {
+      "category": "Settlements & Settlers",
+      "secondaryCategory": "Industry & Commerce",
+      "animate": true,
+      "text": "Industry and commerce follows, peaking five decades later.",
+      "annotations": [
+          { "year": 1850, "note": "1850s: Gold rush & westward expansion" },
+          {"year": 1900, "note": "The second industrial revolution", "category": "Industry & Commerce"}
+      ]
+    },
+    {
+      "category": "African Americans",
+      "animate": true,
+      "text": "This category peaks in the 1860s, and again in 1960s. Can you guess what it is?"
+    },
+    {
+      "category": "African Americans",
+      "text": "This chart shows the years on historical markers about African Americans, which focus on the Civil War and Emancipation and the Civil Rights Movement.",
+      "annotations": [   
+          { "year": 1860, "note": "Civil War & Emancipation" },
+          { "year": 1960, "note": "Civil Rights Movement" }
+      ]
+    },
+    {
+      "category": "Native Americans",
+      "animate": true,
+      "text": "Markers about Native American most commonly discuss the 1830s. Significantly fewer markers about Native Americans reference the 1900s than the 1800s.",
+      "annotation":  [ 
+          {"year": 1830, "note": "1830: Indian Removal Act signed"}
+      ]
+    }
+  ]
+}
