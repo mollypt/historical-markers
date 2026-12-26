@@ -10,14 +10,11 @@
         "War, US Civil",
         "African Americans",
         "Railroads & Streetcars",
-
         "Colonial Era",
-
         "Native Americans",
         "Roads & Vehicles",
         "Agriculture",
         "Sports",
-
         "Civil Rights",
         "Air & Space",
         "Exploration",

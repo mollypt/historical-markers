@@ -14,7 +14,11 @@ export default defineConfig({
             }
         })
     ],
-	resolve: {
+    resolve: {
         dedupe: ['d3-selection', 'd3-transition']
+    },
+    build: {
+        sourcemap: true,
+        minify: false
     }
 });
