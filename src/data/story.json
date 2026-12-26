@@ -2,12 +2,12 @@
   "years": [
     {
       "category": "Total",
-      "text": "This chart shows the percent of all historical markers that reference a year from a given decade.",
+      "text": "This chart shows the percentage of all historical markers that reference each decade.",
       "animate": true
     },
     {
       "category": "Total",
-      "text": "The 1860s is the most-documented decade on U.S. historical markers. <br><br> Most of these markers are about the Civil War. The years 1861 to 1865 are the top five most-referenced years in American history.",
+      "text": "Historial markers discuss the 1860s significantly more than any other decade. <br><br> The years 1861 to 1865—the <b>Civil War</b> years—are the top five most-referenced years in American history.",
       "annotations": [
         { "year": 1770, "note": "The U.S. Revolutionary War begins in 1775" },
         { "year": 1860, "note": "The Civil War starts in 1861" }
@@ -38,7 +38,7 @@
     },
     {
       "category": "African Americans",
-      "text": "This chart shows the years on historical markers about African Americans, which focus on the Civil War and Emancipation and the Civil Rights Movement.",
+      "text": "This chart shows <b>African American history</b>. Historical markers gravitate toward the Civil War and Emancipation and the Civil Rights Movement.",
       "annotations": [   
           { "year": 1860, "note": "Civil War & Emancipation" },
           { "year": 1960, "note": "Civil Rights Movement" }

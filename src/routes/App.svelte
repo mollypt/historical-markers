@@ -24,8 +24,8 @@
 </div>
 
 <div class="text">
-  <p>Each historical topic has its own temporal curve. Explore them here. </p>
-  <p>Just as before, the y-value is the percent of markers mentioning a year in a given deade. Please note that the y-axes are not uniformly scaled.</p>
+  <p>Each historical topic has its own temporal curve. Some are compressed to a few years (spikes), while others' relevance grows and wanes over decades or centuries.</p>
+  <p>The y-value is the percent of markers mentioning a year in a given deade. Please note that the y-axes are not uniformly scaled.</p>
 
 <br>
 <div class="explore">Explore</div>
