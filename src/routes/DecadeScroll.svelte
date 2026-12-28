@@ -24,36 +24,37 @@
     // hide title for first African Americans step
     let hideTitle = $derived(currentIndex==4)
 </script>
+<div class="scrolly-container">
 
-<div class="steps-container">
-    <Scrolly bind:value>
-        {#each stepText as text, i}
-            <div class={{ step: true, active: value === i }}>
-                <div class="step-text">
-                    <p>{@html stepText[i]}</p>
+    <div class="steps-container">
+        <Scrolly bind:value>
+            {#each stepText as text, i}
+                <div class={{ step: true, active: value === i }}>
+                    <div class="step-text">
+                        <p>{@html stepText[i]}</p>
+                    </div>
                 </div>
-            </div>
-        {/each}
-    </Scrolly>
-</div>
+            {/each}
+        </Scrolly>
+    </div>
 
-<div class="sticky">
-    <div class="scroll-line-chart">
-        {#if stepCategory[currentIndex]}
-            {#key currentIndex}
-                <Line
-                    category={stepCategory[currentIndex]}
-                    secondCategory={secondaryCategory[currentIndex]?? null}
-                    annotations={annotations[currentIndex]}
-                    animate={animateStep[currentIndex]}
-                    hoveredIndex={null}
-                    hideTitle={hideTitle}
-                />
-            {/key}
-        {/if}
+    <div class="sticky">
+        <div class="scroll-line-chart">
+            {#if stepCategory[currentIndex]}
+                {#key currentIndex}
+                    <Line
+                        category={stepCategory[currentIndex]}
+                        secondCategory={secondaryCategory[currentIndex]?? null}
+                        annotations={annotations[currentIndex]}
+                        animate={animateStep[currentIndex]}
+                        hoveredIndex={null}
+                        hideTitle={hideTitle}
+                    />
+                {/key}
+            {/if}
+        </div>
     </div>
 </div>
-
 <style>
     .steps-container {
         flex: 0 0 25%;
@@ -107,48 +108,48 @@
 
     /* Mobile */
     @media (max-width: 700px) {
-        .steps-container {
-            position: relative;
-            width: 100%;
-            z-index: 10;
-        }
-
-        .step {
-            min-height: 80vh;
-            width: 100%;
-            justify-content: center;
-            align-items: center;
-        }
-
-        .step-text {
-            width: 85%;
-            padding: 1rem;
-            font-size: 1.1rem;
-            background: rgba(255, 255, 255, 0.9);
-            text-align: left;
-        }
-
-        .step.active .step-text {
-            background: rgba(255, 255, 255, 0.9);
-        }
-
-        .step:last-child {
-            min-height: 200svh;
-        }
-
-        .sticky {
-            position: sticky;
-            top: 5vh;
-            width: 100%;
-            height: 80svh;
-            flex: none;
-            margin-bottom: -80svh;
-            z-index: 1;
-        }
-
-        .scroll-line-chart {
-            width: 100%;
-            height: 100%;
-        }
+    .steps-container {
+        position: relative;
+        width: 100%;
+        z-index: 10;
     }
+
+    .step {
+        min-height: 80vh;
+        width: 100%;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .step-text {
+        width: 85%;
+        padding: 1rem;
+        font-size: 1.1rem;
+        background: rgba(255, 255, 255, 0.9);
+        text-align: left;
+    }
+
+    .step.active .step-text {
+        background: rgba(255, 255, 255, 0.9);
+    }
+
+    .step:last-child {
+        min-height: 200svh;
+    }
+
+    .sticky {
+        position: sticky;
+        top: 5vh;
+        width: 100%;
+        height: 80svh;
+        flex: none;
+        margin-bottom: 0;
+        z-index: 1;
+    }
+
+    .scroll-line-chart {
+        width: 100%;
+        height: 100%;
+    }
+}
 </style>
