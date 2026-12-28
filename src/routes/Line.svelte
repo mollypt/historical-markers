@@ -69,7 +69,7 @@
     $inspect("total markers:", totalMarkers)
     const totalMarkers2 = $derived(
         secondCategory ? 
-        categoryTotals.filter(c=>c.category===category)[0].count : 0
+        categoryTotals.filter(c=>c.category===secondCategory)[0].count : 0
     )
 
     const margins = { x: 40, y: 40 }
