@@ -3,6 +3,8 @@
     import * as d3 from 'd3'
     import decadePcts from "../data/decade_percentages.json"
     import decadeCts from "../data/decade_counts.json"
+    import { csvParse } from 'd3-dsv';
+    import categoryTotalsCSV from '../data/category-totals.csv?raw';
 
     let width = $state(500)
     let height = $state(400)
@@ -12,7 +14,8 @@
     let clipRect = $state()
 
     let { category, animate = false, hoveredIndex = null, onHover, secondCategory = null, annotations = [], hideTitle=false } = $props()
-
+    let categoryTotals = csvParse(categoryTotalsCSV);
+    $inspect(categoryTotals,category)
     // Unique clip path ID for each chart instance
     let clipId = `line-clip-${Math.random().toString(36).slice(2)}`
 
@@ -60,12 +63,11 @@
     // Total markers for each category
     let totalMarkers = $derived(
         category === "Total" ? 196824 : // hardcode total because counting logic doesn't work across categories
-            Object.values(decadeCts[category] ?? {}).reduce((acc, count) => acc + count, 0)
-    )
-
+            categoryTotals.filter(c=>c.category===category)[0].count)
+    $inspect("total markers:", totalMarkers)
     const totalMarkers2 = $derived(
-        secondCategory
-            ? Object.values(decadeCts[secondCategory] ?? {}).reduce((acc, count) => acc + count, 0) : 0
+        secondCategory ? 
+        categoryTotals.filter(c=>c.category===category)[0].count : 0
     )
 
     const margins = { x: 40, y: 40 }
