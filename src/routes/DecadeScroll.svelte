@@ -133,7 +133,7 @@
         }
 
         .step:last-child {
-            min-height: 100svh;
+            min-height: 200svh;
         }
 
         .sticky {
