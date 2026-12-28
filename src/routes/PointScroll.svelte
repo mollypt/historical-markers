@@ -162,6 +162,15 @@ let counts = [
         z-index: 0;
     }
 
+    .label {
+        /* width: 100%; */
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        margin: auto;
+        text-align: center
+    }
+
     .steps-container {
         position: relative;
         z-index: 10;
@@ -180,8 +189,11 @@ let counts = [
     .step-text {
         pointer-events: auto;
         width: 100%;
-        padding: 1.25rem;
-        background: rgba(255, 255, 255, 0.92);
+        padding: .35rem;
+        background: rgba(255, 255, 255, 0.72);
+        border: 1px solid black;
+        text-align: center;
+    
     }
 
     .map {
