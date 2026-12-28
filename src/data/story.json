@@ -67,7 +67,7 @@
       "category": "Native Americans",
       "animate": true,
       "text": "Markers about Native American most commonly discuss the 1830s. Significantly fewer markers about Native Americans reference the 1900s than the 1800s.",
-      "annotation":  [ 
+      "annotations":  [ 
           {"year": 1830, "note": "1830: Indian Removal Act signed"}
       ]
     }

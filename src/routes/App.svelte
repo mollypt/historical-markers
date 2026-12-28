@@ -1,18 +1,18 @@
 
 <script>
-    import Scrolly from "./Scrolly.svelte";
     import Points from "./PointScroll.svelte"
     import SmallMultiple from "./SmallMultiple.svelte"
     import DecadeScroll from "./DecadeScroll.svelte"
     import Bars from "./Bars.svelte"
     import Paragraphs from "./paragraphs.svelte"
+    import { asset } from '$app/paths';
     let value = $state(0);
 
 
 </script>
 <p class="intro-note">This is a custom-coded interactive based on a story I pitched and wrote for <a href="https://www.midstory.org/" target="_blank">Midstory</a> in 2025. Read the original <a href="https://www.midstory.org/what-can-we-learn-from-200000-u-s-historical-markers/" target="_blank">here</a>.</p>
 <div class="title-map-container">
-    <img src="/images/all-markers-dots.png" alt="every marker in the contiguous us">
+    <img src={asset('images/all-markers-dots.png')} alt="every marker in the contiguous us">
 </div>
 <h1>What can we learn from 200,000 historical markers?</h1>
 <br>

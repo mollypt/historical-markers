@@ -1,6 +1,6 @@
 <script>
 import Scrolly from "./Scrolly.svelte";
-import { fade } from 'svelte/transition';
+import { asset } from '$app/paths';
 
 
 let value = $state(0);
@@ -37,7 +37,7 @@ let counts = [
             <span class="category">{labels[i]}</span>
             <span class="count">{counts[i]} markers</span>
         </div>
-        <img src = {image}
+        <img src = {asset(image)}
             alt = "Map"
             class="map"
             class:visible={value === i}

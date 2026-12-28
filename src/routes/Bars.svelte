@@ -4,14 +4,12 @@ import * as d3 from 'd3'
 import { csvParse } from 'd3-dsv';
 
 let width = $state(0)
-// let labelWidth = $derived(0.25 * width);
-// let barWidth = $derived(width - labelWidth - 10);
 let data = csvParse(categoryTotals);
 
 let topCategories = data.sort((a,b)=> Number(b.count) - Number(a.count)).slice(0,12)
 let topCount = Number(topCategories[0].count)
 
-let xScale = $derived(d3.scaleLinear().domain([0, topCount]).range([0, width]))
+let xScale = $derived(d3.scaleLinear().domain([0, topCount]).range([0, width-50]))
 
 
 </script>
