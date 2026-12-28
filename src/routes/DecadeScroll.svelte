@@ -56,58 +56,69 @@
     </div>
 </div>
 <style>
-    .steps-container {
-        flex: 0 0 25%;
-        min-width: 0;
-        z-index: 10;
+.scrolly-container {
+    display: flex;
+    position: relative;
+    width: 100%;
+    align-items: stretch;
+}
+
+.steps-container {
+    flex: 0 0 25%;
+    min-width: 0;
+    z-index: 10;
+}
+
+.step {
+    min-height: 80vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+.step-text {
+    width: 100%;
+    margin: auto;
+    padding: 0.5rem 1.25rem;
+    font-size: 1.25rem;
+    color: black;
+    text-align: left;
+    transition: background 500ms ease;
+    font-family: "franklin-gothic-urw", "Inter";
+}
+
+.step.active .step-text {
+    background: white;
+    color: black;
+}
+
+.step:last-child {
+    min-height: 150vh;
+}
+
+.sticky {
+    position: sticky;
+    top: 10vh;
+    align-self: flex-start;
+    flex: 0 0 75%;
+    min-width: 0;
+    height: 90vh;
+}
+
+.scroll-line-chart {
+    width: 95%;
+    height: 85%;
+    margin: auto;
+}
+
+/* Mobile */
+@media (max-width: 700px) {
+    .scrolly-container {
+        display: block;
     }
 
-    .step {
-        min-height: 80vh;
-        width: 100%;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        box-sizing: border-box;
-    }
-
-    .step-text {
-        width: 100%;
-        margin: auto;
-        padding: 0.5rem 1.25rem;
-        font-size: 1.25rem;
-        color: black;
-        text-align: left;
-        transition: background 500ms ease;
-        font-family: "franklin-gothic-urw", "Inter";
-    }
-
-    .step.active .step-text {
-        background: white;
-        color: black;
-    }
-
-    .step:last-child {
-        min-height: 150svh;
-    }
-
-    .sticky {
-        position: sticky;
-        top: 10vh;
-        align-self: flex-start;
-        flex: 0 0 75%;
-        min-width: 0;
-        height: 90vh;
-    }
-
-    .scroll-line-chart {
-        width: 95%;
-        height: 85%;
-        margin: auto;
-    }
-
-    /* Mobile */
-    @media (max-width: 700px) {
     .steps-container {
         position: relative;
         width: 100%;
@@ -117,8 +128,6 @@
     .step {
         min-height: 80vh;
         width: 100%;
-        justify-content: center;
-        align-items: center;
     }
 
     .step-text {
@@ -142,7 +151,7 @@
         top: 5vh;
         width: 100%;
         height: 80svh;
-        flex: none;
+        margin-top: -80svh;
         margin-bottom: 0;
         z-index: 1;
     }
@@ -152,4 +161,5 @@
         height: 100%;
     }
 }
+
 </style>
