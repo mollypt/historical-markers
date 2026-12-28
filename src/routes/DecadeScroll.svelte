@@ -117,16 +117,17 @@
 @media (max-width: 700px) {
     .scrolly-container {
         display: block;
+        position: relative;
     }
 
     .steps-container {
         position: relative;
         width: 100%;
-        z-index: 10;
+        z-index: 2;
     }
 
     .step {
-        min-height: 80vh;
+        min-height: 80svh;
         width: 100%;
     }
 
@@ -147,13 +148,13 @@
     }
 
     .sticky {
-        position: sticky;
-        top: 5vh;
+        position: absolute;
+        top: 0;
+        left: 0;
         width: 100%;
         height: 80svh;
-        margin-top: -80svh;
-        margin-bottom: 0;
         z-index: 1;
+        pointer-events: none;
     }
 
     .scroll-line-chart {

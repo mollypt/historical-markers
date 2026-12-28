@@ -62,8 +62,10 @@
 
     // Total markers for each category
     let totalMarkers = $derived(
-        category === "Total" ? 196824 : // hardcode total because counting logic doesn't work across categories
-            categoryTotals.filter(c=>c.category===category)[0].count)
+        category === "Total"
+            ? 196824 // counting logic doesn't work across categories
+            : categoryTotals.find(c => c.category === category)?.count ?? 0
+    );
     $inspect("total markers:", totalMarkers)
     const totalMarkers2 = $derived(
         secondCategory ? 
