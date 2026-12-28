@@ -86,7 +86,6 @@
         color: black;
     }
 
-
     .step:last-child {
         min-height: 150svh;
     }
@@ -104,5 +103,52 @@
         width: 95%;
         height: 85%;
         margin: auto;
+    }
+
+    /* Mobile */
+    @media (max-width: 700px) {
+        .steps-container {
+            position: relative;
+            width: 100%;
+            z-index: 10;
+        }
+
+        .step {
+            min-height: 80vh;
+            width: 100%;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .step-text {
+            width: 85%;
+            padding: 1rem;
+            font-size: 1.1rem;
+            background: rgba(255, 255, 255, 0.9);
+            text-align: left;
+        }
+
+        .step.active .step-text {
+            background: rgba(255, 255, 255, 0.9);
+        }
+
+        .step:last-child {
+            min-height: 100svh;
+        }
+
+        .sticky {
+            position: sticky;
+            top: 5vh;
+            width: 100%;
+            height: 80svh;
+            flex: none;
+            margin-bottom: -80svh;
+            z-index: 1;
+        }
+
+        .scroll-line-chart {
+            width: 100%;
+            height: 100%;
+        }
     }
 </style>

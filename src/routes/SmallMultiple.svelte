@@ -53,4 +53,12 @@
     height: 240px;
 }
 
+@media screen and (max-width: 700px) {
+    .small-multiples {
+      width: 80%;
+      margin: auto;
+      display: flex;
+       flex-direction: column;
+ }
+}
 </style>

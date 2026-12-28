@@ -34,14 +34,12 @@
     
 </div>
 
-<div class="text">
-  <p>Each historical topic has its own temporal curve. Some are compressed to a few years (spikes), while others' relevance grows and wanes over decades or centuries.</p>
-  <p>*Note that the y-axes vary, as they are scaled based on the category's maximum value.</p>
+<Paragraphs section={"dates-explore"}></Paragraphs>
 
 <br>
 <div class="explore">Explore</div>
 <br>
-</div>
+
 
 <SmallMultiple></SmallMultiple>
 

@@ -18,6 +18,10 @@
   "dates-intro": [
     "What are the most salient years of American history? I used Python to identify and count the years historical markers include in their text."
   ],
+  "dates-explore": [
+    "Each historical topic has its own temporal curve. Some are compressed to a few years (spikes), while others' relevance grows and wanes over decades or centuries.",
+    "*Note that the y-axes vary, as they are scaled based on the category's maximum value."
+  ],
     "years": [
     {
       "category": "Total",

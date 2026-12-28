@@ -3,7 +3,7 @@
 
     let { section } = $props()
     let copy = $derived(story[section] ?? [])
-    $inspect(copy, section, story)
+
 </script>
     {#each copy as paragraph, i}
         <p class="paragraph">{paragraph}</p>
