@@ -4,19 +4,30 @@
     import Points from "./PointScroll.svelte"
     import SmallMultiple from "./SmallMultiple.svelte"
     import DecadeScroll from "./DecadeScroll.svelte"
-
+    import Bars from "./Bars.svelte"
+    import Paragraphs from "./paragraphs.svelte"
     let value = $state(0);
 
 
 </script>
+<p class="intro-note">This is a custom-coded interactive based on a story I pitched and wrote for <a href="https://www.midstory.org/" target="_blank">Midstory</a> in 2025. Read the original <a href="https://www.midstory.org/what-can-we-learn-from-200000-u-s-historical-markers/" target="_blank">here</a>.</p>
+<div class="title-map-container">
+    <img src="/images/all-markers-dots.png" alt="every marker in the contiguous us">
+</div>
+<h1>What can we learn from 200,000 historical markers?</h1>
+<br>
+<Paragraphs section={"intro"}></Paragraphs>
 
-<!-- <Cities></Cities> -->
- <!-- <div class="title">Contours</div> -->
- <div class="text">
-  <p>The Historical Marker Database contains more than 200,000 U.S. historical markers, offering insight about how cities and towns choose to commemorate their past.
-     I was curious, what are the most salient years in U.S. history? 
-  </p>
- </div>
+<Points></Points>
+<Paragraphs section={"intro2"}></Paragraphs>
+<br>
+<div class="bars-container">
+    <Bars></Bars>
+</div>
+<br>
+<br>
+<Paragraphs section={"dates-intro"}></Paragraphs>
+
 
 <div class="section-container">
     <DecadeScroll></DecadeScroll>
@@ -25,7 +36,7 @@
 
 <div class="text">
   <p>Each historical topic has its own temporal curve. Some are compressed to a few years (spikes), while others' relevance grows and wanes over decades or centuries.</p>
-  <p>The y-value is the percent of markers mentioning a year in a given deade. Please note that the y-axes are not uniformly scaled.</p>
+  <p>*Note that the y-axes vary, as they are scaled based on the category's maximum value.</p>
 
 <br>
 <div class="explore">Explore</div>
@@ -38,6 +49,7 @@
     :global(body) {
         overflow-x: hidden;
         margin: 0;
+        font-family: "franklin-gothic-urw", "Inter";
     }
 
     .section-container {
@@ -48,6 +60,39 @@
         text-align: center;
     }
 
+    .title-map-container {
+        width: 50svw;
+        margin: auto;
+        object-fit: contain;
+        height: auto;
+    }
+
+    .title-map-container img {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
+    h1 {
+        margin: auto;
+        text-align: center;
+        font-size: xx-large;
+        width: 40svw;
+        line-height: normal;
+    }
+    
+    .intro-note {
+        width: 40svw;
+        margin: auto;
+        text-align: center;
+        margin-top: 10px;
+        color: gray;
+        font-style: italic
+    }
+    .bars-container {
+        width: 45svw;
+        margin: auto;
+    }
     .text {
       width: 50%;
       margin: auto;
@@ -68,28 +113,24 @@
       text-align: center;
 
     }
-    @media screen and (max-width: 768px) {
+    @media screen and (max-width: 700px) {
         .section-container {
             flex-direction: column-reverse;
         }
 
-        .steps-container {
-            flex: none;
-            width: 100%;
+        .intro-note {
+            width: 90svw;
         }
 
-        .sticky {
-            position: sticky;
-            top: 0;
-            flex: none;
-            width: 95%;
-            height: 60vh;
-            margin: auto;
+        h1,
+        .title-map-container {
+            width: 90svw;
+        }
+        .bars-container {
+            width: 75svw;
         }
 
-        .step {
-            min-height: 60vh;
-        }
     }
+
 </style>
 ```

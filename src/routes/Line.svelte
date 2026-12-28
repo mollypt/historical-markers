@@ -224,7 +224,7 @@
         {#if secondCategory}
             <path class="data-line" class:off={hoveredIndex !== null} d={pathData} fill="none" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
             <path class="data-line second-line" d={pathData2} fill="none" clip-path="url(#{clipId})" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
-        {:else}
+        {:else} <!-- First line only -->
             <path class="data-line" class:off={hoveredIndex !== null} d={pathData} fill="none" clip-path="url(#{clipId})" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
         {/if}
 

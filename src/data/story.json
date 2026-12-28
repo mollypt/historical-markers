@@ -1,5 +1,24 @@
 {
-  "years": [
+  "intro": [
+    "When J.J. Prats sees a roadside historical marker, he pulls over to read it.",
+    "In 2005, the software programmer built a website to store photos of markers he found around his hometown in Virginia. He decided to open submissions to the public.",
+    "“I started a little hobby,” Prats said, “and it went out of control.”",
+    "Today, his site, the Historical Marker Database, contains more than 200,000 historical markers added by contributors across the country. ",
+    "Prats and his team of volunteer editors review all submissions, verifying each marker’s location and tagging it with topics like Churches & Religion and Paleontology.",
+    "In turn, the Historical Marker Database offers a comprehensive—if inevitably incomplete—view of the histories playing out on American roadsides, parks, and cemeteries, outside courthouses, schools, and churches, on former forts and battlefields.",
+    "“I learn the history that people in that area want to tell,” Prats said. “I wonder what stories they didn't want to tell.” ",
+    "So, what are historical markers telling us?"
+  ],
+  "intro2": [
+    "“Roadside markers are such an identifiable piece of the nation's historical landscape,” said John Garrison Marks, director of the American Association for State and Local History.",
+    "They're also “a reflection of civic life,” as community members often lead the effort to install new markers, Marks explained. “There has to be local interest and investment, and someone has to keep pushing through a process that often takes years before you finally get an unveiling ceremony.”",
+    "The most common marker topic is Settlements & Settlers, which appears on more than 32,000 U.S. markers. The topic, as defined by Prats' team, includes pilgrims' arrival to Plymouth Rock, Japanese immigrants' settlements in California, and America's alphabetically first crossroad at the intersection of Autauga and Academy Streets in Autaugaville, Alabama.",
+    "Industry & Commerce follows close behind as the second-largest topic with more than 31,000 markers. The U.S. Civil War and Churches & Religion are the third- and fourth-largest topics."
+    ],
+  "dates-intro": [
+    "What are the most salient years of American history? I used Python to identify and count the years historical markers include in their text."
+  ],
+    "years": [
     {
       "category": "Total",
       "text": "This chart shows the percentage of all historical markers that reference each decade.",
@@ -7,7 +26,7 @@
     },
     {
       "category": "Total",
-      "text": "Historial markers discuss the 1860s significantly more than any other decade. <br><br> The years 1861 to 1865—the <b>Civil War</b> years—are the top five most-referenced years in American history.",
+      "text": "Historial markers discuss the 1860s significantly more than any other decade. <br><br> The years 1861 to 1865—the Civil War years—are the top five most-referenced years in American history.",
       "annotations": [
         { "year": 1770, "note": "The U.S. Revolutionary War begins in 1775" },
         { "year": 1860, "note": "The Civil War starts in 1861" }
@@ -38,7 +57,7 @@
     },
     {
       "category": "African Americans",
-      "text": "This chart shows <b>African American history</b>. Historical markers gravitate toward the Civil War and Emancipation and the Civil Rights Movement.",
+      "text": "This chart shows African American history. Historical markers gravitate toward the Civil War and Emancipation and the Civil Rights Movement.",
       "annotations": [   
           { "year": 1860, "note": "Civil War & Emancipation" },
           { "year": 1960, "note": "Civil Rights Movement" }
