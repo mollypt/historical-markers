@@ -42,7 +42,8 @@
 
 
 <SmallMultiple></SmallMultiple>
-
+<br>
+<Paragraphs section={"end"}></Paragraphs>
 <style>
     :global(body) {
         overflow-x: hidden;

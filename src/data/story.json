@@ -11,15 +11,17 @@
   ],
   "intro2": [
     "“Roadside markers are such an identifiable piece of the nation's historical landscape,” said John Garrison Marks, director of the American Association for State and Local History.",
-    "They're also “a reflection of civic life,” as community members often lead the effort to install new markers, Marks explained. “There has to be local interest and investment, and someone has to keep pushing through a process that often takes years before you finally get an unveiling ceremony.”",
+    "They're also a reflection of civic life, as community members often lead the effort to install new markers. “There has to be local interest and investment,” Marks said, “and someone has to keep pushing through a process that often takes years before you finally get an unveiling ceremony.”",
     "The most common marker topic is Settlements & Settlers, which appears on more than 32,000 U.S. markers. The topic, as defined by Prats' team, includes pilgrims' arrival to Plymouth Rock, Japanese immigrants' settlements in California, and America's alphabetically first crossroad at the intersection of Autauga and Academy Streets in Autaugaville, Alabama.",
     "Industry & Commerce follows close behind as the second-largest topic with more than 31,000 markers. The U.S. Civil War and Churches & Religion are the third- and fourth-largest topics."
     ],
   "dates-intro": [
-    "What are the most salient years of American history? I used Python to identify and count the years historical markers include in their text."
+    "Beyond topics, the text on markers offers insight into how we think about history.",
+    "For one, the years written on markers reveal when, in time, we place various concepts and events."
   ],
   "dates-explore": [
-    "Each historical topic has its own temporal curve. Some are compressed to a few years (spikes), while others' relevance grows and wanes over decades or centuries.",
+    "Native American history, of course, didn't “decline” after the Indian Removal Act. Historical markers perhaps tell us more about how history is documented than about history itself.",
+    "With this in mind, each historical topic has its own temporal curve. Some are compressed to a few years (spikes), while others' relevance grows and wanes over decades or centuries.",
     "*Note that the y-axes vary, as they are scaled based on the category's maximum value."
   ],
     "years": [
@@ -51,7 +53,7 @@
       "text": "Industry and commerce follows, peaking five decades later.",
       "annotations": [
           { "year": 1850, "note": "1850s: Gold rush & westward expansion" },
-          {"year": 1900, "note": "The second industrial revolution", "category": "Industry & Commerce"}
+          {"year": 1900, "note": "The second industrial revolution", "category": "Industry & Commerce", "mobileDy": 25}
       ]
     },
     {
@@ -75,5 +77,11 @@
           {"year": 1830, "note": "1830: Indian Removal Act signed"}
       ]
     }
+  ],
+  "end": [
+    "Every year, states and towns dedicate thousands of new markers.",
+    "And each week, editors of the Historical Marker Database add between 200 and 300 new markers to their website.",
+    "While new markers continue to document industrial and settler history, they also increasingly share less-documented histories. In the last five years, most new markers were categorized under African Americans, followed by Industry and Commerce, Settlements and Settlers, Education, Civil Rights, and Women.",
+    "Prats has no intention of slowing down. “What I enjoy most is going out,” Prats said, “and trying to find them.”"
   ]
 }

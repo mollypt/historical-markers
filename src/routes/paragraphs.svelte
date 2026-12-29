@@ -6,7 +6,7 @@
 
 </script>
     {#each copy as paragraph, i}
-        <p class="paragraph">{paragraph}</p>
+        <p class="paragraph">{@html paragraph}</p>
     {/each}
 
 <style>

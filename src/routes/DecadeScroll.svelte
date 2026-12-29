@@ -114,21 +114,27 @@
 }
 
 /* Mobile */
+/* Mobile */
 @media (max-width: 700px) {
     .scrolly-container {
-        display: block;
+        display: grid;
         position: relative;
+        width: 100%;
     }
 
     .steps-container {
+        grid-column: 1;
+        grid-row: 1;
         position: relative;
         width: 100%;
         z-index: 2;
+        opacity: 1;
     }
 
     .step {
         min-height: 80svh;
         width: 100%;
+        opacity: 1;
     }
 
     .step-text {
@@ -137,6 +143,7 @@
         font-size: 1.1rem;
         background: rgba(255, 255, 255, 0.9);
         text-align: left;
+        border: 1px solid black;
     }
 
     .step.active .step-text {
@@ -148,13 +155,16 @@
     }
 
     .sticky {
-        position: absolute;
+        grid-column: 1;
+        grid-row: 1;
+        position: sticky;
         top: 0;
-        left: 0;
-        width: 100%;
+        align-self: start;
         height: 80svh;
+        width: 100%;
         z-index: 1;
         pointer-events: none;
+        background: transparent;
     }
 
     .scroll-line-chart {

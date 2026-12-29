@@ -19,6 +19,8 @@
     // Unique clip path ID for each chart instance
     let clipId = `line-clip-${Math.random().toString(36).slice(2)}`
 
+    let isMobile = $derived(width < 600);
+
     // Wrap annotation text into lines
     function wrapText(text, maxLength = 16) {
         const words = String(text ?? "").split(/\s+/)
@@ -163,12 +165,14 @@
 
             const x = xScale(point.year)
             const y = yScale(point.value)
-            const lines = wrapText(item.note, 16) // thres for wrapping  line
-            const lineHeight = 18
-            const labelBottom = y - 30
-            const labelY = labelBottom - (lines.length - 1) * lineHeight - 4
+            const mobileDy = isMobile ? (item.mobileDy ?? 0) : 0;
 
-            return [{...item, x, y, lines, labelY, labelBottom, backgroundY: labelY - 16, backgroundHeight: labelBottom - labelY + 16
+            const lines = wrapText(item.note, 16) // thres for wrapping  line
+            const lineHeight = isMobile ? 14 : 18
+            const labelBottom = y - 30
+            const labelY = labelBottom - (lines.length - 1) * lineHeight - 4 - mobileDy
+
+            return [{...item, x, y, lines, labelY, labelBottom, backgroundY: labelY - 16, backgroundHeight: (lines.length - 1) * lineHeight + 24
             }]
         })
     })
@@ -183,15 +187,39 @@
         </defs>
 
         <!-- Title -->
-        <text x={width / 2} y={margins.y * .5} text-anchor="middle" class="chart-title" class:hidden={hideTitle}>
+        <!-- Desktop -->
+        <text x={width / 2} y={margins.y * .5} text-anchor="middle" class="chart-title desktop-title"
+            class:hidden={hideTitle}
+        >
             {category}
-            <tspan class="category-count">{Number(totalMarkers).toLocaleString()} markers</tspan>
-
+            <tspan class="category-count">
+                {Number(totalMarkers).toLocaleString()} markers
+            </tspan>
             {#if secondCategory}
                 <tspan class="second-category-title"> · {secondCategory}</tspan>
-                <tspan class="category-count">{Number(totalMarkers2).toLocaleString()} markers</tspan>
+                <tspan class="category-count">
+                    {Number(totalMarkers2).toLocaleString()} markers
+                </tspan>
             {/if}
         </text>
+
+        <!-- Mobile title -->
+        {#if secondCategory}
+            <g class="mobile-title" class:hidden={hideTitle}>
+                <text x={width / 2} y="20" text-anchor="middle" class="chart-title">
+                    {category}
+                    <tspan class="category-count">
+                        {Number(totalMarkers).toLocaleString()} markers
+                    </tspan>
+                </text>
+                <text x={width / 2} y="40" text-anchor="middle" class="chart-title">
+                    <tspan class="second-category-title">{secondCategory}</tspan>
+                    <tspan class="category-count">
+                        {Number(totalMarkers2).toLocaleString()} markers
+                    </tspan>
+                </text>
+            </g>
+        {/if}
 
         <g class="x-axis" bind:this={xAxis} transform="translate(0, {height - margins.y})"></g>
         <g class="y-axis" bind:this={yAxis} transform="translate({margins.x}, 0)"></g>
@@ -205,17 +233,17 @@
             <g class="annotation">
                 <line x1={item.x} x2={item.x} y1={item.y} y2={item.labelBottom} class="annotation-line"
                 />
-
+        
                 <rect
-                    x={item.x - 60}
+                    x={item.x - 50}
                     y={item.backgroundY}
-                    width="120"
+                    width="100"
                     height={item.backgroundHeight}
                     fill="white"
                 />
-
+        
                 <circle cx={item.x} cy={item.y} r="3.75" class="annotation-point"/>
-
+        
                 <text x={item.x} y={item.labelY} text-anchor="middle" class="annotation-text">
                     {#each item.lines as line, j}
                         <tspan x={item.x} dy={j === 0 ? 0 : "1.2em"}>{line}</tspan>
@@ -377,5 +405,24 @@
     .annotation-line {
         stroke: black;
         stroke-width: 1;
+    }
+
+    .mobile-title {
+        display: none;
+}
+
+    @media (max-width: 600px) {
+        .desktop-title {
+            display: none;
+        }
+
+        .mobile-title {
+            display: block;
+        }
+
+        .annotation-text {
+            font-size: 12px;
+        }
+
     }
 </style>
